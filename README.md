@@ -60,7 +60,3 @@ Feel free to reach out — I’m always excited for any interesting opportunitie
 ## Github Stats
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=minkim2002&theme=github-dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
-
-[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=minkim2002&layout=compact&theme=github_dark&hide_border=true&langs_count=8&exclude_repo=3D-SHARKS)](https://github.com/anuraghazra/github-readme-stats)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=minkim2002&theme=darkhub&rank=-C&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
