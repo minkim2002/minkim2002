@@ -1,12 +1,12 @@
 # 👋 Hi there!
 
 I’m **Min Kim**, a Software Engineer at **Unison** and a 2024 graduate of **William & Mary** (B.S. in Computer Science & Economics).  
+I'm currently doing Master's degree in Artificial Intelligence at **University of Pennsylvania**
 
 💻 I’m a **full-stack software engineer** with interests in:
+- AI / Machine Learning 🤖
 - Cybersecurity 🔐  
 - Trading 💹  
-- AI / Machine Learning 🤖
-
 ---
 
 ## 🚀 Featured Projects
@@ -20,7 +20,7 @@ I’m **Min Kim**, a Software Engineer at **Unison** and a 2024 graduate of **Wi
 
 ### 📬 Get in Touch!
 
-Feel free to reach out — I’m always excited to chat about my projects or collaborate on new ideas!
+Feel free to reach out — I’m always excited for any interesting opportunities!!
 ✉️ [minkimdom1103@gmail.com](minkimdom1103@gmail.com)
 
 ## Programming
